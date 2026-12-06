@@ -1,0 +1,6 @@
+{
+  "category": "games",
+  "short_description": "Spin the wheel to crack the vault! Zero in on hidden pins by color glow and beat the alarm timer.",
+  "description": "Spin the wheel to crack the vault! Zero in on hidden pins by color glow and beat the alarm timer.",
+  "changelog": "Tactile safe-cracking gameplay built for the BUSY Bar's encoder wheel and 72x16 LED display\n\nColor-coded proximity feedback (blue, orange, yellow, bright green) to help you zero in on each hidden pin\n\nAlarm countdown bar with time penalties for wrong clicks and escalating warning ticks as time runs low\n\nCustom sound effects for dial ticks, pin locks, penalties, and cracking the vault, plus a Sound Effects toggle in settings\n\nThree difficulty levels in settings (Easy: 3 pins/45s, Normal: 4 pins/40s, Hard: 5 pins/35s) and an option to invert wheel direction\n\nLocal best-time tracking saved per difficulty with a \"NEW BEST!\" callout when you beat your record\n\nRuns 100% offline with zero network calls"
+}

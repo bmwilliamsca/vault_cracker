@@ -1,0 +1,26 @@
+{
+  "format_version": 1,
+  "version": 1,
+  "fields": {
+    "difficulty": {
+      "type": "enum",
+      "label": "Difficulty",
+      "default": "normal",
+      "options": [
+        { "value": "easy", "label": "Easy (3 pins, 45s)" },
+        { "value": "normal", "label": "Normal (4 pins, 40s)" },
+        { "value": "hard", "label": "Hard (5 pins, 35s)" }
+      ]
+    },
+    "invert_wheel": {
+      "type": "boolean",
+      "label": "Invert wheel",
+      "default": false
+    },
+    "sound": {
+      "type": "boolean",
+      "label": "Sound effects",
+      "default": true
+    }
+  }
+}
